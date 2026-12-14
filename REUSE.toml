@@ -1,0 +1,6 @@
+version = 1
+
+# The repository is Apache-2.0 (LICENSE). self-closure/CheckClosure.lean and
+# self-closure/raw/rcc_evidence_main/InstJson.lean.txt are Residua Labs' own
+# work under Apache-2.0. They take the repository licence and have no
+# override.

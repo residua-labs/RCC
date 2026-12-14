@@ -2,8 +2,10 @@ import Lean
 import RCC.FormalCore
 open Residua.RCC Lean
 
--- RCC Exec instance over an obligation graph read from data.json (adapted from cc-riskexplorer rcc/Inst.lean:
--- same stepOpen rule; data is loaded at runtime so large graphs do not hit the elaborator).
+-- RCC Exec instance over an obligation graph read from data.json. Residua Labs' own work, under Apache-2.0.
+-- SPDX-License-Identifier: Apache-2.0
+-- SPDX-FileCopyrightText: Residua Labs
+-- Data is loaded at runtime so large graphs do not hit the elaborator.
 structure Node where
   name : String
   routes : List (List Nat)

@@ -42,8 +42,8 @@ reading every obligation is covered by on-tree evidence, so no node is dropped.
 
 | input | value |
 |---|---|
-| Residua source commit | `b54a914fcf20d6715412d11f1a2e69f2b52c07cd` (main) |
-| executable (this file's sha256) | `ad901c74339cb3822f1440d3fb8d46d9457363f34a3cd370828e96a8940e8ec1` |
+| Residua source commit | public Residua `60bce917879c230d63df977f9ad48cb1a74266f8` for the four vendored `RCC/Support/` files (Apache-2.0); `b54a914fcf20d6715412d11f1a2e69f2b52c07cd` is not in the public history |
+| executable (this file's sha256) | `d2300887a85661954a59e5b026a5ee85213f6866b03b06beb80399ba81e21209` |
 | `data_literal.json` sha256 | `8ec85cfd76decf4bc3876cd70244d0199b90e9ef15cdc87b8c690105d07bc57f` |
 | `data_strict.json` sha256 | `8ec85cfd76decf4bc3876cd70244d0199b90e9ef15cdc87b8c690105d07bc57f` |
 | `RCC_V2_OBLIGATION_MIGRATION.json` sha256 | `d8b9b472e3840503fadf88c2fdf95117a54a1e7d5db314d17c36fc12046d2ed9` |

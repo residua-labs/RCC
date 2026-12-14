@@ -26,7 +26,7 @@ RCC is an instance of [MST-NF](https://github.com/residua-labs/MST-NF): every cl
 
 - This repository is the complete RCC Lean development, apart from one excluded module listed below. It contains 239 library modules and 190 test modules, and every theorem's axioms are audited.
 - **RCC's own closure is computed, like everyone else's.** Its own obligation catalogue (108 entries, published in [`self-closure/`](self-closure/)), run through RCC's normalizer, gives `Closed|closed=117` on both the literal and the strict reading (raw output and inputs: [`self-closure/verdict.txt`](self-closure/verdict.txt)). `closed=117` counts the executable's graph nodes, not catalogue entries: the graph has 116 nodes — the 108 obligations plus 8 `disposition:*` producer nodes that feed the eight named gaps' dispositions back into the graph — and the count adds the `RCC-V2-closure` intent node itself. The named caveat is inside the catalogue itself: `RC-3b`, "RCC self-check may govern only a successor epoch", is one of the eight `out_of_scope_documented` dispositions. `closure_claim = 0`.
-- **This release.** Built from Residua `main` at `b54a914fcf`. No theorem uses `Classical.choice` any more: the previous release listed 7 that did (in `RCC.ClosureExhaustion`, `RCC.CrossEpochFairness94`, `RCC.E2Target`, `RCC.RCC94Target`). Each was re-proved with its statement byte-identical, and the census below is the raw output of `scripts/PrintAxioms.lean`. Before publication, two independent auditors from different model families each passed the same seven checks: file digests, the axiom census reproduced from a fresh build, the closure verdict, the delta against the previous stage, the census script itself, hygiene, and that every number in this README is present in the raw outputs.
+- **This release.** The four vendored modules in `RCC/Support/` are cited from public Residua `60bce917879c230d63df977f9ad48cb1a74266f8` (Apache-2.0). The id `b54a914fcf` is not in the public Residua history. No theorem uses `Classical.choice` any more: the previous release listed 7 that did (in `RCC.ClosureExhaustion`, `RCC.CrossEpochFairness94`, `RCC.E2Target`, `RCC.RCC94Target`). Each was re-proved with its statement byte-identical, and the census below is the raw output of `scripts/PrintAxioms.lean`. Before publication, two independent auditors from different model families each passed the same seven checks: file digests, the axiom census reproduced from a fresh build, the closure verdict, the delta against the previous stage, the census script itself, hygiene, and that every number in this README is present in the raw outputs.
 - RCC is part of the dependency closure of Residua's releases, which start at **0.1** (bootstrap version + R-CIC current state + dependency closure). See [residua-labs/Residua](https://github.com/residua-labs/Residua).
 
 ## Contents
@@ -67,7 +67,9 @@ hashes differ from those in the original source tree.
 
 A few RCC modules depend on Residua code outside RCC. That code is vendored here,
 unchanged apart from import lines, as separate modules; their declarations keep their
-original Residua namespaces.
+original Residua namespaces. They were vendored from public Residua
+`60bce917879c230d63df977f9ad48cb1a74266f8` (Apache-2.0). The id `b54a914fcf`
+is not in the public Residua history.
 
 | Module | Residua source | Used by |
 |---|---|---|
@@ -123,4 +125,4 @@ lake env lean --run scripts/PrintAxioms.lean # axiom summary for all RCC theorem
 
 ## License
 
-Apache-2.0. See `LICENSE` and `NOTICE`.
+The repository is licensed under Apache-2.0 (LICENSE), with third-party notices in NOTICES.md.
